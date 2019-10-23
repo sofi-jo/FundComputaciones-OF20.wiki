@@ -91,13 +91,13 @@
     <td>Encontrar el valor de D multiplicando (B) por (C) dividiéndolo para (A) </td>
     <td>Decimal</td>
     <td>Proceso</td>
-    <td>D >(B*C)/A</td>
+    <td>(B*C)/A  ->D</td>
   </tr>
   <tr>
-    <th>Establecer proporcionalidad</th>
-    <td>Establecer la proporcionalidad entre A y B</td>
-    <td></td>
-    <td></td>
-    <td>A -> B</td>
+    <th>Presentar Resultado</th>
+    <td>Obtener el valor final de D</td>
+    <td>Decimal</td>
+    <td>Salida</td>
+    <td>d(0-n)</td>
 
 </table>
