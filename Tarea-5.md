@@ -6,25 +6,89 @@
     <th scope="row">Nombre de la Variable</th>
     <th>Descripción</th>
     <th>Tipo de dato</th>
+    <th>Tipo de Variable</th>
     <th>Dominio</th>
   </tr>
   <tr>
-    <th>Condición</th>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
+    <th>Ingresar al Url</th>
+    <td>Ingresar a la página donde vamos a crear a la cuenta de correo eléctronico e ingresar en registrarse</td>
+    <td>Cadena</td>
+    <td>Entrada</td>
+    <td>x(40)</td>
   </tr>
   <tr>
-    <th>Temperatura</th>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
+    <th>Ingresar datos</th>
+    <td>Ingresar datos personales como: Nombre, Apellido, etc</td>
+    <td>Cadena</td>
+    <td>Entrada</td>
+    <td>x(50)[{A-Z}; {a-z}; B{}]</td>
   </tr>
   <tr>
-    <th>Vientos</th>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
+    <th>Ingresar fecha de nacimiento</th>
+    <td>Ingresar día, mes y año de nacimiento</td>
+    <td> entero</td>
     <td>S 16 km/h</td>
   </tr>
+  <tr>
+    <th>Ingresar un nombre</th>
+    <td>Ingresar el nombre de nuestro usuario</td>
+    <td>Cadena</td>
+    <td>Entrada</td>
+    <td>x(15)[{a-z};{0-9}]</td>
 
+  </tr>
+  <tr>
+    <th>Ingresar contraseña</th>
+    <td>Ingresar lla contraseña para nuestra cuenta</td>
+    <td>Cadena</td>
+    <td>Entrada</td>
+    <td>x(15)[{a-z};{0-9}]</td>
+</table>
+
+## Ejercicio 2: Se requiere resolver una regla de tres simple.
+
+<table class="egt">
+
+  <tr>
+    <th scope="row">Nombre de la Variable</th>
+    <th>Descripción</th>
+    <th>Tipo de dato</th>
+    <th>Tipo de Variable</th>
+    <th>Dominio</th>
+  </tr>
+  <tr>
+    <th>A</th>
+    <td>Valor de la variable 1</td>
+    <td>Decimal</td>
+    <td>Entrada</td>
+    <td>d(0-n)</td>
+  </tr>
+  <tr>
+    <th>B</th>
+    <td>Valor de la variable 2</td>
+    <td>Decimal</td>
+    <td>Entrada</td>
+    <td>d(0-n)</td>
+  </tr>
+  <tr>
+    <th>C</th>
+    <td>Valor de la variable 3</td>
+    <td>Decimal</td>
+    <td>Entrada</td>
+    <td>d(0-n)</td>
+  </tr>
+  <tr>
+    <th>Establecer proporcionalidad</th>
+    <td>Establecer la proporcionalidad entre A y B</td>
+    <td></td>
+    <td></td>
+    <td>A -> B</td>
+
+  </tr>
+  <tr>
+    <th>Ingresar contraseña</th>
+    <td>Ingresar lla contraseña para nuestra cuenta</td>
+    <td>Cadena</td>
+    <td>Entrada</td>
+    <td>x(15)[{a-z};{0-9}]</td>
 </table>
