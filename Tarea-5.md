@@ -55,7 +55,7 @@
     <th>Descripción</th>
     <th>Tipo de dato</th>
     <th>Tipo de Variable</th>
-    <th>Dominio</th>
+    <th>Expresiones</th>
   </tr>
   <tr>
     <th>A</th>
