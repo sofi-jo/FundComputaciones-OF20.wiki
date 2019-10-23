@@ -40,6 +40,18 @@ False
 ## Ejercicio 05.02
 ### Represente, utilizando los operadores y los símbolos de lógica simbólica, las expresiones que se proponen. Vea el ejemplo. 
 
+### **MontoCompra** es igual a **PrecioProducto** multiplicado por **PrecioUnitario**. menos el **MontoDescuento** que se haya autorizado 
+
+MontoCompra <-- (PrecioProducto * PrecioUnitario) - MontoDescuento
+
+### **AutorizaciónCredito** sólo es posible si **MontoCompra** es menor que **CréditoDisponible**
+
+AutorizaciónCredito <-- MontoCompra < CreditoDisponible
+
+### **RechazoCredito** es lo contrario a **AutorizacionCredito**
+
+RechazoCredito ≠ AutorizacionCredito
+
 # Farrell, Capítulo 2
 ## Explique por qué cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted.
 
