@@ -11,11 +11,15 @@
 
 * **50/5 > 30 v 2 =2**
 
-10 > 
+10 > 30 v 2=2
 
-* **(20 + 30) / (10*(4/2))**
+F v V
 
-(50)/ (10*(2))
+V
+
+* (20 + 30) / (10*(4/2))
+
+(50)/ (10*(2)) 
 
 50/20
 
@@ -30,6 +34,8 @@
 False
 
 * **~("a" = "A" v (20*30*50 > 10*40) ^ (30^2 > 15^4))**
+
+~ (V v (
 
 ## Ejercicio 05.02
 ### Represente, utilizando los operadores y los símbolos de lógica simbólica, las expresiones que se proponen. Vea el ejemplo. 
