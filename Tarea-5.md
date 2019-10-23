@@ -26,8 +26,9 @@
   <tr>
     <th>Ingresar fecha de nacimiento</th>
     <td>Ingresar día, mes y año de nacimiento</td>
-    <td> entero</td>
-    <td>S 16 km/h</td>
+    <td>Cadena</td>
+    <td>Entrada</td>
+    <td>x[1(1-31)-1(1-12)-4(0-9)]</td>
   </tr>
   <tr>
     <th>Ingresar un nombre</th>
@@ -86,9 +87,17 @@
 
   </tr>
   <tr>
-    <th>Ingresar contraseña</th>
-    <td>Ingresar lla contraseña para nuestra cuenta</td>
-    <td>Cadena</td>
-    <td>Entrada</td>
-    <td>x(15)[{a-z};{0-9}]</td>
+    <th>Se calcula D</th>
+    <td>Encontrar el valor de D multiplicando (B) por (C) dividiéndolo para (A) </td>
+    <td>Decimal</td>
+    <td>Proceso</td>
+    <td>D >(B*C)/A</td>
+  </tr>
+  <tr>
+    <th>Establecer proporcionalidad</th>
+    <td>Establecer la proporcionalidad entre A y B</td>
+    <td></td>
+    <td></td>
+    <td>A -> B</td>
+
 </table>
