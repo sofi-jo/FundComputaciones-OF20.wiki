@@ -174,7 +174,7 @@
 
   //Declaración de variables
 
-   litros[d(0-n)], nombreLiquido[x(20)], Subtotal[d(0-n)], total[d(0-n)], galones [d(0-n)]
+   litros[d(0-n)], nombreLiquido[x(20)], Subtotal[c(0.26)], total[d(0-n)], galones [d(0-n)]
 
   //Inicialización de variables
 
