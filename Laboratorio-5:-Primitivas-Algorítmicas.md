@@ -171,26 +171,28 @@
 
 ### Miniespecificación
 **Inicio**
+
   //Declaración de variables
+
    litros[d(0-n)], nombreLiquido[x(20)], Subtotal[d(0-n)], total[d(0-n)], galones [d(0-n)]
 
   //Inicialización de variables
-   litros->0, nota2 ->0, nota3 ->0, subtotal ->0, total ->0
+
+   litros->0, nombreLiquido ->0, Subtotal->0.26 , Total->0, Galones->0
 
   //Entrada de Datos
-  <<"Ingresar el valor de la nota1"
-  >>nota1
 
-  <<"Ingresar el valor de la nota2"
-  >>nota2
+  <<"Ingresar la cantidad de litros"
+  >>litros
 
-  <<"Ingresar el valor de la nota3"
-  >>nota3
+  <<"Ingresar el nombre del líquido"
+  >>nombreLiquido
 
-  Subtotal- nota1+ nota2+ nota3
-  Total- subtotal/3
+   Total<- litros/Subtotal
 
-  <<""El promedio de las notas:"",
+   Galones<- Total
+
+  <<""Litros a galones:"",
      +total
 
    **Fin**
