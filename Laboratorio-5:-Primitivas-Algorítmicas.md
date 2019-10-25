@@ -83,8 +83,10 @@
   //Entrada de Datos
   <<"Ingresar el valor de la nota1"
   >>nota1
+
   <<"Ingresar el valor de la nota2"
   >>nota2
+
   <<"Ingresar el valor de la nota3"
   >>nota3
 
