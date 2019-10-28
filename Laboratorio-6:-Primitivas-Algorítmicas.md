@@ -271,4 +271,64 @@ Fin proc
 
 ### Fin
 
+## Ejemplo 3.12 Cálculo de la resistencia total de un circuito en paralelo
+
+Suponga que un circuito eléctrico tiene dos resistencias en paralelo, R1 y R2, diseñe un algoritmo para calcular la resistencia total del circuito.
+
+Análisis: La resistencia total de un circuito en paralelo de n resistencias
+está representada por la ecuación:  1/Rt= 1/R1 + 1/R2 + ... +1/Rn
+
+Luego, la resistencia total del circuito está dada por la fórmula
+
+Rt= 1/[(1/R1)+(1/R2)...+(1+Rn)]
+
+Por lo tanto, cuando se tienen dos resistores conectados en paralelo, la resistencia total es:
+
+Rt= 1/[(1/R1)+(1/R2)]
+
+Proc: Cálculo de la resistencia total de dos resistores conectados en paralelo 
+
+Lea R1,R2 // Lee los resistores R1 y R2 del circuito
+
+// Calcula la expresión del número de conexiones
+
+Rt ← 1/((1/R1) + (1/R2))
+
+Escriba “Para un circuito con dos resistores = ”, R1, “, ”, R2
+
+// Escribe el valor de las resistencia conectadas en paralelo R1 y R2
+
+Escriba “conectado en paralelo, la resistencia total Rt es igual a = ”, Rt
+
+// Escribe el calculo de la resistencia total
+
+Fin proc
+### Inicio
+  //Declaración de Variables
+
+  R1(d(0-n)), R2(d(0-n)), Rt(d(0-n))
+
+  //Inicializacion de variables
+
+  R1<-0, R2<-0, Rt<-0
+
+  //Entrada de datos
+
+  <<"Ingrese El valor del Resistor 1"
+  >> R1
+
+  <<"Ingrese El valor del Resistor 2"
+  >> R2
+
+  //Proceso
+
+  Rt<-1/((1/R1) + (1/R2))
+
+  //Salida de datos
+  <<"Un circuito de resistores",+R1, +R2;
+  <<"Conectado en paralelo, la resistencia total es: ", +Rt
+
+
+
+
 
