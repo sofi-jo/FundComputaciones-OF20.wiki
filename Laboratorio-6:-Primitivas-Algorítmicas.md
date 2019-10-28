@@ -152,6 +152,7 @@ Fin proc
   <<"El volumen del cono", "es", +v
 
 ### Fin
+
 ## Ejemplo 3.10 Número total de conexiones entre los servidores de una red dado un conjunto de n servidores que apoyen una red de computadores.
 
 Diseñe un algoritmo para calcular el número total de conexiones entre los
@@ -317,6 +318,7 @@ Fin proc
   <<"Ingrese El valor del Resistor 1"
   >> R1
 
+
   <<"Ingrese El valor del Resistor 2"
   >> R2
 
@@ -325,10 +327,190 @@ Fin proc
   Rt<-1/((1/R1) + (1/R2))
 
   //Salida de datos
-  <<"Un circuito de resistores",+R1, +R2;
+
+  <<"Un circuito de resistores",+R1, "y", +R2;
+
   <<"Conectado en paralelo, la resistencia total es: ", +Rt
 
+### Fin 
+
+## Ejemplo 3.13 Área del trapecio circular
+
+Dado el radio mayor (R) y el radio menor (r) de un trapecio circular de amplitud en grados igual a g grados, diseñe un algoritmo que calcule el área del trapecio circular.
+Análisis: La ecuación representativa del área (A) del trapecio circular es
+A = [∏(R² - r²)]/360
+
+Proc: Cálculo del área del trapecio circular 
+
+// Lee primero el radio mayor (Rma), el radio menor (Rme) y
+
+// la amplitud en grado (g)
+
+// Se debe tener en cuenta diferenciar las variables
+
+// de lecturas de los dos radios
+
+Entero:Rma, Rme, g, Pi, A
+
+LeaRma,Rme, g
+
+Pi ← 3.1416 // Se inicializa la constante Pi
+
+A ← (Pi × (Rma × Rma − Rme × Rme) × g)/360
+
+// Calcula el área del trapecio circular
+Escriba “Para un trapecio de radio mayor y de radio menor
+
+iguales a = ”, Rma, “, ”, Rme
+
+Escriba “Si el trapecio tiene una amplitud en grados de = ”, g
+
+Escriba “El área del trapecio circular es igual a = ”, A
+
+// Escribe el área del trapecio circular
+
+Fin proc
+### Inicio
+  //Declaración de Variables
+
+  Rma(i(0-n)), numPi(c(3,1416)), Rme(i(0-n)), g(i(0-n)), A(d(0-n))
+
+  //Inicializacion de variables
+
+  Rma<-0, numPi<-3,1416, Rme<-0, g<-0, A<-0
+
+  //Entrada de datos
+
+  <<"Ingresar el valor de el radio mayor"
+  >> Rma
+
+  <<"Ingresar el valor de el radio menor"
+  >>Rme
+
+  <<"Ingresar el valor de la amplitud en grados"
+  >>g
+ 
+  //Proceso
+
+  A<-(numPi*(Rma*Rma-Rme*Rme))/360
+
+  //Salida de datos
+
+  <<"Si el trapecio tiene una amplitud de",+g ,"El área del trapecio circular es :",+A
+
+### Fin
+
+Ejemplo 3.14 Cálculo del valor presente
 
 
+Suponga que un inversionista invierte un capital C a una tasa de interés t durante n años. Si el interés de inversión es del 7 %, diseñe un algoritmo que calcule el valor presente del capital invertido al final del año K de la inversión.
 
+Análisis: Un capital C que se invierte a una tasa de interés del t a n años al término de los años mencionados recibir ‘a un capital que traído a valor presente (V P) es igual a: VP= C/ (1 + t)n 
+
+Proc: Valor presente de una inversión 
+
+Entero: C, K
+
+Real: t, V P
+
+Lea C,K // Se lee el capital C y el número de años K
+
+t ← 7/100 // Se inicializa la constante del interés de inversión
+
+V P ← C/(1 + t)<sup>k</sup> // Se calcula el valor presente de la inversión en los K años
+
+// La notación ++ es el símbolo del operador exponencial
+
+Escriba “El valor presente de la inversión es = ”, V P
+
+Fin proc
+### Inicio
+  //Declaración de Variables
+
+  c(i(0-n)), K(i(0-n)), t(d(0-n)), VP(d(0-n))
+
+  //Inicializacion de variables
+
+  c<-0, K<-0, t<-0, VP<-0
+
+  //Entrada de datos
+
+  <<"Ingresar el valor de el capital"
+  >> c
+
+  <<"Ingresar el valor de el número de años "
+  >>k
+ 
+  //Proceso
+
+  t<-7/100
+  VP<- C/(1+t)^k
+ 
+
+  //Salida de datos
+
+  <<"El valor presente de la inversión es:", +VP
+
+### Fin
+
+
+Ejemplo 3.15 Método de ciframiento del Caesar
+
+Suponga el sistema de números digitales [0 al 9]; en un sistema de seguridad
+utilizan el método de cifrado llamado Caesar Method con un desplazamiento
+de n (1 ≤ n ≤ 9); si se captura un digito fuente igual a d, diseñe una algoritmo para cifrar el digito.
+
+Análisis: Los número digitales son 0 1 2 3 4 5 6 7 8 9; si cada uno de ellos se cifra con el método del Caesar con desplazamiento de 1 unidad, los resultados son 1 2 3 4 5 6 7 8 9 10; si a estos números se le aplica el módulo 10, el resultado de la función da un texto cifrado de números igual a 1 2 3 4 5 6 7 8 9 0; luego, si el código es 72815234 si se cifran sus dígitos, con la función de cifrado anteriormente expuesta, da como resultado 83926345;
+
+por lo tanto, la función de Encriptación  (E) que recibe un dígito d y se
+desplaza n posiciones de cifrado está representada por la ecuación
+
+En(d) = (d + n)mod 10
+
+Proc: Caesar Method con desplazamiento n 
+
+Entero: d, n, c
+
+Lea d, n // Se lee el dígito que se va a cifrar d y el desplazamiento aplicado n
+
+c ← (d + n)mod 10 // cifrado del d´ıgito con desplazamiento  n sobre la variable c
+
+// mod es la función módulo
+
+Escriba “El dígito de entrada = ”, d
+
+Escriba “Cifrado con el método del Caesar con un desplazamiento = ”, d
+
+Escriba “El dígito cifrado es igual a = ”, c
+
+Fin proc
+
+### Inicio
+  //Declaración de Variables
+
+  n(i(0-n)), d(i(0-n)), c(i(0-n))
+
+  //Inicialización de variables
+
+  n<-0, d<-0, c<-0
+
+  //Entrada de datos
+
+  <<"Ingrese el dígito que se va a cifrar "
+  >> d
+
+  <<"Ingrese el desplazamiento aplicado"
+  >> n
+
+  //Proceso
+
+  c ← (d + n)mod 10
+
+  //Salida de datos
+
+  <<"El dígito de entrada",n,
+    "cifrado con el método del caesar con un desplazamiento: ",d 
+    " el dígito cifrado es igual a:",c
+
+### Fin 
 
