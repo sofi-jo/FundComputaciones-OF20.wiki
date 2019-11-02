@@ -1,0 +1,137 @@
+### 3.10.1 Condicionales
+
+## 1. Escriba instrucciones Si-Sino apropiadas para cada una de las siguientes condiciones:
+
+a) Si un ángulo es igual a 90 grados, imprima el mensaje “El ángulo es un ángulo recto”; de lo contrario imprima el mensaje “El ángulo no es un ángulo recto”.
+
+b) Si la temperatura está por encima de 100 grados, despliegue el mensaje “arriba del punto de ebullición del agua”; de lo contrario despliegue el mensaje “abajo del punto de ebullición del agua”.
+
+c) Si el número es positivo, sume al número sumpos, sino sume el número a sumneg.
+
+d) Si la pendiente es menor que 0.5, fije la variable flag en 0; de lo contrario fijar flag en 1.
+
+e) Si la edad es mayor que 18, muestre el mensaje “La persona es mayor de edad”; en caso contrario, muestre “La persona es menor de edad”.
+
+f) Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario, “Es un hombre”.
+
+g) Si la diferencia entre voltios1 y voltios2 es menor que 0.001, fije la variable aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1 − voltios2)/2.0.
+
+h) Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es demasiado alta”.
+
+i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como (temp1 − temp2) ∗ 0.01.
+
+j ) Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico − experimental) ∗ 100/teorico.
+
+k) Si x es mayor que y y z es menor que 20, lea un valor para p.
+
+l) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.
+
+## 2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, determine si es correcta o incorrecta. Tenga en cuenta los años bisiestos.
+
+Entrada: El día, mes y año de una fecha.
+
+Salida: Debería decir si la fecha ingresada es válida o no.
+
+## 3. Haga un algoritmo que dado dos números determine si uno es divisor del otro.
+
+Entrada: Dos números enteros.
+
+Salida: Si el número menor es o no divisor del otro.
+
+## 4. Escriba un algoritmo para calcular el valor de la presión en libras por pulgada cuadrada (psi) de una onda descrita como sigue:
+
+Para tiempo, t, igual a o menor que 35 segundos, la presión es 0.46t psi, y para tiempo mayor que 35 segundos la presión es 0.19t + 9.45 psi.
+
+El programa deberá pedir el tiempo como entrada y deberá desplegar la presión como salida.
+Entrada: El tiempo
+
+Salida: Presión en psi.
+
+## 5. Construya un algoritmo que reciba como datos de entrada tres números enteros, y regrese como dato de salida un mensaje que diga si esos tres números enteros pueden ser las medidas de los lados de un triángulo rectángulo.
+
+Entrada: Tres números enteros.
+
+Ej: 4, 4, 4.
+
+Salida: No pueden ser los lados de un triángulo rectángulo.
+
+## 7. Escriba un algoritmo que le pida al usuario que introduzca dos números. Si el primer número introducido es mayor que el segundo, el programa deberá imprimir el mensaje “El primer número es mayor”; de lo contrario deberá imprimir el mensaje “El primer número es menor”. Pruebe su algoritmo introduciendo los números 5 y 8 y luego usando los números 11 y 2. ¿Qué piensa que desplegara su algoritmo si los dos números introducidos son iguales? Pruebe este caso.
+
+## 8. La tolerancia de componentes críticos en un sistema se determina por la aplicación de acuerdo con la siguiente tabla:
+
+Estado de la especificación Tolerancia
+
+Exploración espacial      Menor que 0.1%
+
+Grado militar                  Mayor que o igual a 0.1% y menor que 1%
+
+Grado comercial            Mayor que o igual a 1% y menor que 10%
+
+Grado de juguete          Mayor que o igual a 10%
+
+Usando esta información  escriba un algoritmo que acepte la lectura de tolerancia de un componente y determine la especificación que debería asignarse al componente.
+
+Entrada: 0.02
+
+Salida: Exploración espacial
+
+## 10. Escriba un programa que lea tres enteros y emita un mensaje que indique si están o no en orden numérico.
+
+Entrada: 3
+
+Entrada: 2
+
+Entrada: 5
+
+Salida: Los números no están orden.
+
+Entrada: 3
+
+Entrada: 4
+
+Entrada: 5
+
+Salida: Los números si están orden
+
+## 11. Escriba una sentencia Si-Sino que clasifique un entero en una de las siguientes categorías y escriba un mensaje adecuado:
+
+x <0     0≤ x ≤ 100     x > 100
+
+Entrada: 5
+
+Salida: El número es menor o igual que 100 y mayor o igual que 0.
+
+## 14. Escriba un algoritmo que clasifique un entero leído del teclado de acuerdo a los siguientes puntos:
+
+a) Si es 30 o mayor, o negativo, visualice un mensaje en ese sentido;
+
+b) si es un número primo, potencia de 2 o un número compuesto, visualice
+el mensaje correspondiente;
+
+c) si es 0 o 1, muestre “cero” o “unidad”, según corresponda.
+
+Entrada: 12
+
+Salida: El número corresponde a la categoría B.
+
+## 17. El costo de inscripción en un concurso de Algoritmia es de 100 000 pesos por inscripción de la universidad más 5 000 pesos por cada alumno participante. Si la universidad se inscribe con al menos 250 participantes, no se cobran los 100 000 pesos de inscripción del colegio. Haga un algoritmo que reciba como entrada el número de estudiantes que un colegio va a inscribir en un evento de olimpiadas y que calcule el monto del pago por la inscripción.
+
+Entrada: 50
+
+Salida: 350000
+
+Entrada: 252
+
+Salida: 1260000
+
+## 18. Haga un programa que reciba como entrada tres números y diga si hay alguno que sea múltiplo de los otros dos; en caso afirmativo debe decir cuál es.
+
+Entrada: 5, 3, 2
+
+Salida: No
+
+Entrada: 5, 20, 4
+
+Salida: Si, 20
+
+
