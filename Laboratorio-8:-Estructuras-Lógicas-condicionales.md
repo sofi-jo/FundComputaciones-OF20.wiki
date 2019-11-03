@@ -2,11 +2,42 @@
 
 ## 1. Escriba instrucciones Si-Sino apropiadas para cada una de las siguientes condiciones:
 
-a) Si un ángulo es igual a 90 grados, imprima el mensaje “El ángulo es un ángulo recto”; de lo contrario imprima el mensaje “El ángulo no es un ángulo recto”.
+**a) Si un ángulo es igual a 90 grados, imprima el mensaje “El ángulo es un ángulo recto”; de lo contrario imprima el mensaje “El ángulo no es un ángulo recto”.**
 
-b) Si la temperatura está por encima de 100 grados, despliegue el mensaje “arriba del punto de ebullición del agua”; de lo contrario despliegue el mensaje “abajo del punto de ebullición del agua”.
+Inicio
+
+ Si (angulo == a 90) entonces
+
+    << "El ángulo es un ángulo recto"
+
+ Sino
+
+    <<"El ángulo no es un ángulo recto"
+
+ Fin-si 
+
+Fin 
+
+**b) Si la temperatura está por encima de 100 grados, despliegue el mensaje “arriba del punto de ebullición del agua”; de lo contrario despliegue el mensaje “abajo del punto de ebullición del agua”.**
+
+Inicio 
+
+ Si(temperatura>=100 grados) entonces
+
+    <<"arriba del punto de ebullición del agua"
+
+ Sino 
+
+    <<"abajo del punto de ebullición del agua”
+  
+ Fin-si
+
+Fin
 
 c) Si el número es positivo, sume al número sumpos, sino sume el número a sumneg.
+
+Inicio 
+  Si
 
 d) Si la pendiente es menor que 0.5, fije la variable flag en 0; de lo contrario fijar flag en 1.
 
@@ -31,6 +62,7 @@ l) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.
 Entrada: El día, mes y año de una fecha.
 
 Salida: Debería decir si la fecha ingresada es válida o no.
+
 
 ## 3. Haga un algoritmo que dado dos números determine si uno es divisor del otro.
 
