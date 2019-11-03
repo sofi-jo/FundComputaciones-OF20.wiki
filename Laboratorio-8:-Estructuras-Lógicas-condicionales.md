@@ -63,6 +63,88 @@ Entrada: El día, mes y año de una fecha.
 
 Salida: Debería decir si la fecha ingresada es válida o no.
 
+**Inicio**
+
+  //Declaración de variables
+
+   dia(i(0-n)), mes(i(0-n)), año(i(0-n))
+
+  //Inicialización de variabloes
+ 
+   dia<-0, mes<-0, anio<-0
+
+  //Entrada de datos
+
+   <<"Ingrese el dia"
+   >>dia
+
+   <<"Ingrese el numero del mes"
+   >>mes
+
+   <<"Ingrese el año"
+   >>anio
+ 
+  //Proceso
+ 
+   Si(anio>= 1990 && año <=2010) entonces
+
+     Si( mes>0 && mes <=12) entonces
+
+       Si( mes ==1 || mes ==3 || mes == 5 || mes == 7|| mes==8 || mes==10 || mes==12) entonces
+
+         Si( día>0 && dia <= 31) entonces
+ 
+           << "Fecha correcta"
+
+         Sino
+
+           <<"Fecha incorrecta"
+
+         Fin-si
+
+       Fin-si
+      
+       Si( mes==4 || mes==6 || mes==9 || mes==11) entonces
+
+         Si (dia>0 && dia <=30) entonces
+
+           <<"Fecha correcta"
+
+         Sino
+
+           <<"Fecha incorrecta"
+
+       Fin-si
+
+       Si(anio % 4==0 && anio % 100 !=0) entonces
+
+         Si(dia>0 && <=29) entonces
+
+           <<"fecha correcta
+
+         Sino
+
+           <<"fecha incorrecta"
+
+       Sino 
+
+         Si(dia>0 && dia <=28) entonces
+
+           <<"fecha correcta"
+
+         Sino 
+
+           <<"fecha incorrecta"
+
+         Fin-si
+
+       Fin-si   
+       
+     Fin-si
+
+   Fin-si 
+
+**Fin**             
 
 ## 3. Haga un algoritmo que dado dos números determine si uno es divisor del otro.
 
