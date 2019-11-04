@@ -86,7 +86,7 @@ Inicio
 
   Si(ingreso=="F") entonces
 
-   <<"Es una mujer"
+    <<"Es una mujer"
 
   Sino
 
@@ -97,6 +97,7 @@ Inicio
 Fin
 
 **g) Si la diferencia entre voltios1 y voltios2 es menor que 0.001, fije la variable aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1 − voltios2)/2.0.**
+
 Inicio
 
   Si(voltios1-voltios2<0.001) entonces
@@ -124,6 +125,7 @@ Inicio
 Fin
 
 **i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como (temp1 − temp2) ∗ 0.01.**
+
 Inicio
 
   Si(temp1-temp2>2.4) entonces
@@ -135,6 +137,7 @@ Inicio
 Fin
 
 **j ) Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico − experimental) ∗ 100/teorico.**
+
 Inicio
 
 
@@ -148,11 +151,12 @@ Fin
 
 **k) Si x es mayor que y y z es menor que 20, lea un valor para p.**
 
-   Inicio
+Inicio
 
   Si((x>y)&&(Z<20) entonces
 
    >>"Ingrese el valor de p"
+
    <<p
 
   Fin-si
@@ -166,6 +170,7 @@ Inicio
   Si((distancia>20)&&(distancia<35)) entonces
 
    >>"Ingrese valor para tiempo"
+
    <<tiempo
 
   Fin-si
