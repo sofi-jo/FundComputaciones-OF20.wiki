@@ -34,28 +34,143 @@ Inicio
 
 Fin
 
-c) Si el número es positivo, sume al número sumpos, sino sume el número a sumneg.
+**c) Si el número es positivo, sume al número sumpos, sino sume el número a sumneg.**
 
 Inicio 
-  Si
 
-d) Si la pendiente es menor que 0.5, fije la variable flag en 0; de lo contrario fijar flag en 1.
+  Si (num>=1) entonces
 
-e) Si la edad es mayor que 18, muestre el mensaje “La persona es mayor de edad”; en caso contrario, muestre “La persona es menor de edad”.
+     num=num+sumpos
 
-f) Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario, “Es un hombre”.
+  Sino
 
-g) Si la diferencia entre voltios1 y voltios2 es menor que 0.001, fije la variable aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1 − voltios2)/2.0.
+     num=num+sumneg
+   
+  Fin-si
+  
+  Fin
 
-h) Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es demasiado alta”.
+**d) Si la pendiente es menor que 0.5, fije la variable flag en 0; de lo contrario fijar flag en 1.**
+ 
+ Inicio
 
-i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como (temp1 − temp2) ∗ 0.01.
+    Si(pendiente<0.5) entonces
 
-j ) Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico − experimental) ∗ 100/teorico.
+      flag=0
 
-k) Si x es mayor que y y z es menor que 20, lea un valor para p.
+    Sino
 
-l) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.
+      flag=1
+  
+  Fin
+
+**e) Si la edad es mayor que 18, muestre el mensaje “La persona es mayor de edad”; en caso contrario, muestre “La persona es menor de edad”.**
+
+Inicio
+   
+    Si(edad>18) entonces
+
+      <<"La persona es mayor de edad"
+
+    Sino
+
+      <<"La persona es menor de edad"
+
+    Fin-si
+
+Fin
+
+**f) Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario, “Es un hombre”.**
+
+Inicio
+
+  Si(ingreso=="F") entonces
+
+   <<"Es una mujer"
+
+  Sino
+
+   <<"Es un hombre"
+
+  Fin-si
+
+Fin
+
+**g) Si la diferencia entre voltios1 y voltios2 es menor que 0.001, fije la variable aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1 − voltios2)/2.0.**
+Inicio
+
+  Si(voltios1-voltios2<0.001) entonces
+
+   aprox=0
+
+  Sino
+
+   aprox=(voltios1-voltios2)/2.0
+
+  Fin-si
+
+Fin
+
+**h) Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es demasiado alta”.**
+
+Inicio
+
+  Si(frecuencia>60) entonces
+
+   <<"La frecuencia es demasiado alta"
+
+  Fin-si
+
+Fin
+
+**i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como (temp1 − temp2) ∗ 0.01.**
+Inicio
+
+  Si(temp1-temp2>2.4) entonces
+
+   error=(temp1-temp2)*0.01
+
+  Fin-si
+
+Fin
+
+**j ) Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico − experimental) ∗ 100/teorico.**
+Inicio
+
+
+  Si(teorico-experimental>5) entonces
+
+   error=(teorio-experimental)*100/teorico
+
+  Fin-si
+
+Fin
+
+**k) Si x es mayor que y y z es menor que 20, lea un valor para p.**
+
+   Inicio
+
+  Si((x>y)&&(Z<20) entonces
+
+   >>"Ingrese el valor de p"
+   <<p
+
+  Fin-si
+
+Fin
+
+**l) Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.**
+
+Inicio
+
+  Si((distancia>20)&&(distancia<35)) entonces
+
+   >>"Ingrese valor para tiempo"
+   <<tiempo
+
+  Fin-si
+
+Fin
 
 ## 2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, determine si es correcta o incorrecta. Tenga en cuenta los años bisiestos.
 
