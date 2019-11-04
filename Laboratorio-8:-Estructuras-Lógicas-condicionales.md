@@ -84,15 +84,15 @@ Fin
 
 Inicio
 
-  Si(ingreso=="F") entonces
+    Si(ingreso=="F") entonces
 
-    <<"Es una mujer"
+      <<"Es una mujer"
 
-  Sino
+    Sino
 
-   <<"Es un hombre"
+      <<"Es un hombre"
 
-  Fin-si
+    Fin-si
 
 Fin
 
@@ -100,15 +100,15 @@ Fin
 
 Inicio
 
-  Si(voltios1-voltios2<0.001) entonces
+    Si(voltios1-voltios2<0.001) entonces
 
-   aprox=0
+      aprox=0
 
-  Sino
+     Sino
 
-   aprox=(voltios1-voltios2)/2.0
+       aprox=(voltios1-voltios2)/2.0
 
-  Fin-si
+     Fin-si
 
 Fin
 
@@ -116,11 +116,11 @@ Fin
 
 Inicio
 
-  Si(frecuencia>60) entonces
+      Si(frecuencia>60) entonces
 
-   <<"La frecuencia es demasiado alta"
+        <<"La frecuencia es demasiado alta"
 
-  Fin-si
+      Fin-si
 
 Fin
 
@@ -128,11 +128,11 @@ Fin
 
 Inicio
 
-  Si(temp1-temp2>2.4) entonces
+      Si(temp1-temp2>2.4) entonces
 
-   error=(temp1-temp2)*0.01
+         error=(temp1-temp2)*0.01
 
-  Fin-si
+      Fin-si
 
 Fin
 
@@ -141,11 +141,11 @@ Fin
 Inicio
 
 
-  Si(teorico-experimental>5) entonces
+    Si(teorico-experimental>5) entonces
 
-   error=(teorio-experimental)*100/teorico
+      error=(teorio-experimental)*100/teorico
 
-  Fin-si
+    Fin-si
 
 Fin
 
@@ -153,13 +153,13 @@ Fin
 
 Inicio
 
-  Si((x>y)&&(Z<20) entonces
+    Si((x>y)&&(Z<20) entonces
+ 
+      >>"Ingrese el valor de p"
 
-   >>"Ingrese el valor de p"
+      <<p
 
-   <<p
-
-  Fin-si
+    Fin-si
 
 Fin
 
