@@ -189,7 +189,7 @@ Salida: Debería decir si la fecha ingresada es válida o no.
 
    dia(i(0-n)), mes(i(0-n)), año(i(0-n))
 
-  //Inicialización de variabloes
+  //Inicialización de variables
  
    dia<-0, mes<-0, anio<-0
 
@@ -272,14 +272,95 @@ Entrada: Dos números enteros.
 
 Salida: Si el número menor es o no divisor del otro.
 
+**Inicio** 
+
+ //Declaración de variables
+
+   num1(i(0-n)), num2(i(0-n))
+
+ //Inicialización de variables
+
+   num1<-0, num2<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del número 1"
+
+   >>num1
+
+   <<"Ingrese el valor del número2"
+
+   >>num2
+
+ //Proceso
+
+   Si(num2<num1) entonces
+   
+      Si(num1%num2==0) entonces
+
+       <<"el número menor es divisor del otro"
+
+      Sino
+
+       <<"el numero menor no es divisor del otro"
+
+      Fin-si
+
+   Sino
+
+       Si(num2%num1==0) entonces
+
+       <<"el número menor es divisor del otro"
+
+      Sino
+
+       <<"el numero menor no es divisor del otro"
+
+      Fin-si
+
+   Fin-si
+
+**Fin**   
+
 ## 4. Escriba un algoritmo para calcular el valor de la presión en libras por pulgada cuadrada (psi) de una onda descrita como sigue:
 
 Para tiempo, t, igual a o menor que 35 segundos, la presión es 0.46t psi, y para tiempo mayor que 35 segundos la presión es 0.19t + 9.45 psi.
 
 El programa deberá pedir el tiempo como entrada y deberá desplegar la presión como salida.
+
 Entrada: El tiempo
 
 Salida: Presión en psi.
+
+**Inicio** 
+
+ //Declaración de variables
+
+   t(i(0-n)), presion(d(0-n)),
+
+ //Inicialización de variables
+
+   t<-0, presion<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el valor tiempo"
+
+   >>t
+
+ //Proceso
+
+   Si(t<=35)entonces
+
+     presion<-0.46t psi
+
+   Sino
+
+     presion<-0.19t + 9.45 psi.
+
+   Fin-si
+
+**Fin**
 
 ## 5. Construya un algoritmo que reciba como datos de entrada tres números enteros, y regrese como dato de salida un mensaje que diga si esos tres números enteros pueden ser las medidas de los lados de un triángulo rectángulo.
 
@@ -289,7 +370,88 @@ Ej: 4, 4, 4.
 
 Salida: No pueden ser los lados de un triángulo rectángulo.
 
+**Inicio** 
+
+ //Declaración de variables
+
+   num1(i(0-n)), num2(i(0-n)), num3(i(0-n))
+
+ //Inicialización de variables
+
+   num1<-0, num2<-0, num<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del número 1"
+
+   >>num1
+
+   <<"Ingrese el valor del número2"
+
+   >>num2
+
+   <<"Ingrese el valor del número3"
+
+   >>num3
+
+ //Proceso
+
+   Si(((num1)ˆ2+(num2)ˆ2)==(num3)ˆ2) entonces
+
+    <<"Las medidas son de un triangulo de rectangulo"
+
+   Sino Si(((num1)ˆ2+(num3)ˆ2)==(num2)ˆ2)entonces
+
+    <<"Las medidas son de un triangulo de rectangulo"
+
+   Sino Si (num3)ˆ2+(num2)ˆ2)==(num1)ˆ2)entonces
+
+    <<"Las medidas son de un triangulo de rectangulo"
+   Sino
+
+    <<"Las medidas no son de un triangulo rectangulo"
+
+   Fin-si
+
+**Fin**
+     
+
 ## 7. Escriba un algoritmo que le pida al usuario que introduzca dos números. Si el primer número introducido es mayor que el segundo, el programa deberá imprimir el mensaje “El primer número es mayor”; de lo contrario deberá imprimir el mensaje “El primer número es menor”. Pruebe su algoritmo introduciendo los números 5 y 8 y luego usando los números 11 y 2. ¿Qué piensa que desplegara su algoritmo si los dos números introducidos son iguales? Pruebe este caso.
+
+**Inicio** 
+
+ //Declaración de variables
+
+   num1(i(0-n)), num2(i(0-n))
+
+ //Inicialización de variables
+
+   num1<-0, num2<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del número 1"
+
+   >>num1
+
+   <<"Ingrese el valor del número2"
+
+   >>num2
+
+
+ //Proceso
+
+   Si(num1>num2) entonces
+
+     <<"El primer numero es mayor"
+
+   Sino
+
+     <<"El primer numero es menor"
+
+   Fin-si
+
+**Fin**
 
 ## 8. La tolerancia de componentes críticos en un sistema se determina por la aplicación de acuerdo con la siguiente tabla:
 
@@ -308,6 +470,43 @@ Usando esta información  escriba un algoritmo que acepte la lectura de toleranc
 Entrada: 0.02
 
 Salida: Exploración espacial
+**Inicio** 
+
+ //Declaración de variables
+
+   toleracia(d(0-n))
+
+ //Inicialización de variables
+
+   tolerancia<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el grado de tolerancia"
+
+   >>tolerancia
+
+ //Proceso
+  
+   Si(tolerancia<0.1) entonces
+
+     <<"Exploracion espacial"
+
+   Sino Si(tolerancia>=0.1 && tolerancia<1) entonces
+
+     <<"Grado militar"
+
+   Sino Si(toleracia>=1 && toleracia<10) entonces
+
+     <<"Grado comercial"
+
+   Sino Si(tolerancia>=10) entonces
+
+     <<"Grado de juguete"
+
+   Fin-Si
+
+**Fin**
 
 ## 10. Escriba un programa que lea tres enteros y emita un mensaje que indique si están o no en orden numérico.
 
@@ -326,7 +525,53 @@ Entrada: 4
 Entrada: 5
 
 Salida: Los números si están orden
+**Inicio** 
 
+ //Declaración de variables
+
+   num1(i(0-n)), num2(i(0-n)), num3(i(0-n))
+
+ //Inicialización de variables
+
+   num1<-0, num2<-0, num<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del número 1"
+
+   >>num1
+
+   <<"Ingrese el valor del número2"
+
+   >>num2
+
+   <<"Ingrese el valor del número3"
+
+   >>num3
+
+ //Proceso
+
+   Si(num1<num2)entonces
+
+    Si(num2<num3) entonces 
+
+      <<"Estan en orden"
+
+    Sino
+
+      <<"No estan orden"
+
+    Fin-Si
+
+   Sino
+
+      <<"No estan en orden"
+
+   Fin-si
+
+**Fin**
+     
+          
 ## 11. Escriba una sentencia Si-Sino que clasifique un entero en una de las siguientes categorías y escriba un mensaje adecuado:
 
 x <0     0≤ x ≤ 100     x > 100
@@ -334,6 +579,38 @@ x <0     0≤ x ≤ 100     x > 100
 Entrada: 5
 
 Salida: El número es menor o igual que 100 y mayor o igual que 0.
+
+ //Declaración de variables
+
+   x(i(0-n))
+
+ //Inicialización de variables
+
+   x<-0, 
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del x"
+
+   >>x
+
+ //Proceso
+  
+   Si(x<0)entonces
+
+    <<"El número es menor que 0"
+
+   Sino Si(0<=x<=100)entonces
+
+    <<"El número es mayor igual que 0 y menor igual a 100"
+
+   Sino Si(x>100)entonces
+
+    <<"El número es mayor a 100"
+   
+   Fin-si
+
+**Fin**
 
 ## 14. Escriba un algoritmo que clasifique un entero leído del teclado de acuerdo a los siguientes puntos:
 
@@ -357,7 +634,34 @@ Salida: 350000
 Entrada: 252
 
 Salida: 1260000
+**Inicio**
 
+ //Declaración de variables
+
+   x(i(0-n)) valor(i(0-n)
+
+ //Inicialización de variables
+
+   x<-0, 
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del x"
+
+   >>x
+
+   Si(x>=250)entonces 
+
+     valor=5000*x
+
+   Sino
+
+     valor=100000+(5000*x)
+
+   Fin-si
+
+**Fin**
+    
 ## 18. Haga un programa que reciba como entrada tres números y diga si hay alguno que sea múltiplo de los otros dos; en caso afirmativo debe decir cuál es.
 
 Entrada: 5, 3, 2
