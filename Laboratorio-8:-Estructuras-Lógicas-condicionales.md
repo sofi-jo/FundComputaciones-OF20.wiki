@@ -586,7 +586,7 @@ Salida: El número es menor o igual que 100 y mayor o igual que 0.
 
  //Inicialización de variables
 
-   x<-0, 
+   x<-0
 
  //Entrada de datos
 
@@ -624,6 +624,19 @@ c) si es 0 o 1, muestre “cero” o “unidad”, según corresponda.
 Entrada: 12
 
 Salida: El número corresponde a la categoría B.
+
+  //Declaración de variables
+   x(d(0-n))
+  //Inicialización de variables
+   x<-0
+  //Entrada de datos
+  <<"Ingresa el número"
+  >>x
+  //Proceso
+    Si( x>30 | x<0) entonces
+      >>"El número corresponde a la categoría A"
+    Sino
+      Si(
 
 ## 17. El costo de inscripción en un concurso de Algoritmia es de 100 000 pesos por inscripción de la universidad más 5 000 pesos por cada alumno participante. Si la universidad se inscribe con al menos 250 participantes, no se cobran los 100 000 pesos de inscripción del colegio. Haga un algoritmo que reciba como entrada el número de estudiantes que un colegio va a inscribir en un evento de olimpiadas y que calcule el monto del pago por la inscripción.
 
@@ -671,5 +684,34 @@ Salida: No
 Entrada: 5, 20, 4
 
 Salida: Si, 20
+**Inicio** 
+
+ //Declaración de variables
+
+   a(i(0-n)), b(i(0-n)), c(i(0-n))
+
+ //Inicialización de variables
+
+   a<-0, b<-0, c<-0
+
+ //Entrada de datos
+
+   <<"Ingrese el valor del número 1"
+
+   >>a
+
+   <<"Ingrese el valor del número2"
+
+   >>b
+
+   <<"Ingrese el valor del número3"
+
+   >>c
+
+ //Proceso
+   Si (a%b==0)entonces
+     Si (b%c==0)entonces
+       Si (a%c==0)entonces
+         >>Si, +
 
 
