@@ -77,3 +77,46 @@ Dado un número que se ingresa por teclado se debe verificar si el número es: (
 Datos de entrada: -5
 Salida: El número -5 es impar 
             El número -5 es negativo 
+
+Inicio 
+
+ //Declaración de variables
+
+   num(i(0-n))
+ 
+ //Inicialización de variables
+   
+   num<-0 
+
+ //Entrada de datos
+
+   <<“Escribir el número”
+
+   >>num
+
+ //Proceso 
+
+   Si(num%2==0) entonces
+
+     <<“El número”, +num, “es par”
+
+
+   Sino
+   
+     <<“El número”, +num, “es impar”
+
+    FinSi 
+
+
+    Si(num>0) entonces
+
+     <<“El número”, +num, “es positivo”
+
+
+   Sino
+   
+     <<“El número”, +num, “es negativo ”
+
+    FinSi 
+
+Fin 
