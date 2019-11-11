@@ -1,0 +1,31 @@
+
+21. Realice la representación del siguiente dominio
+Representar una clave de 13 dígitos, 5 son letra, y 8 número a excepción de los números 3,5 y 7
+clave[x(13)[(5)[x(A-Z),(a-z)]],[(8)[i(0,1,2,4,6,8,9)]]]
+
+22. Resuelva siguientes expresiones paso a paso por orden de precedencia 
+{–[(10/2)v(20*30(5+15-2)>2*4)]^[3^2>4^3]}
+{–[5v10800>8]^[9>64]}
+{5^10800<8^9>64}
+{V^F^F}
+F
+
+23. Identifique las variables del siguiente enunciado y desarrollar, algoritmos orientado a datos, miniespecificacion y prueba de escritorio del siguiente ejercicio.
+
+Una librería vende libros bajo las siguientes condiciones: si el cliente es tipo 1(docente) se le descuenta el 30%, si el cliente es tipo 2 (estudiante) sele descuenta el 20% y si el cliente es de tipo 3 sele descuenta el 10%. Cuando el cliente realiza la compra, se deben ingresar: el nombre del cliente, tipo de cliente(1,2,3), la cantidad de lirbos y el costo del libro. Si la cantidad de libros solicitada es mayor de 5 de hace un descuento adicional de 4%, en caso de ser mayor de 10 unidades se hace un descuento adicional de 8%. Al final del proceso se debe presentar nombre del cliente, total a pagar, descuento y neto a pagar 
+
+
+24. Analice,desarrolle la miniespecificación y realice una prueba de escritorio para el siguiente ejercicio 
+
+El director de una escuela está organizando un viaje de estudios, y requiere determinar cuánto debe cobrar a cada alumno y cuánto debe pagar a la compañía de viajes por el servicio. La forma de cobrar es la siguiente si son 100 alumnos o más, el costo por cada alumno es de $65; de 50 a 99 alumnos, el costo es de $70, de 30 a 49, de $95, y si son menos de 30, el costo de la renta del autobús es de $4000, sin importar el número de alumnos 
+
+Salida: Presentsr el pago a la compañía de autobuses y lo que debe pagar cada alumno por el viaje 
+
+
+25.Analice,desarrolle la miniespecificación y realice una prueba de escritorio para el siguiente ejercicio 
+
+Dado un número que se ingresa por teclado se debe verificar si el número es: (a) par o impar, (b) positivo o negativo 
+
+Datos de entrada: -5
+Salida: El número -5 es impar 
+            El número -5 es negativo 
