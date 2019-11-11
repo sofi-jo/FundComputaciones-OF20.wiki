@@ -25,11 +25,15 @@ F
 **Inicio**
   //Declaración de Variables
 
-    reb1,reb2,reb3,costoLib,totalSinR,total,subtotal,d(0-n) cantLib,i(o-n) tipo,(1,2,3) nomb,x(30)
+    reb1,reb2,reb3,costoLib,totalSinR,total,subtotal,d(0-n)
+ 
+    cantLib,i(o-n) tipo,(1,2,3) nomb,x(30)
 
   //Inicializacion de Variables
 
-     reb1 <- 0, reb2 <- 0, reb3 <- 0, costoLib <- 0, totalSinR <- 0, total <- 0, subtotal <- 0, cantLib <- 0, tipo <- 0 
+     reb1 <- 0, reb2 <- 0, reb3 <- 0, costoLib <- 0, totalSinR <- 0,
+
+     total <- 0, subtotal <- 0, cantLib <- 0, tipo <- 0 
 
   //Entrada de Datos
 
