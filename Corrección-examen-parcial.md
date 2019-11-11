@@ -23,7 +23,53 @@ F
 
 Salida: Presentsr el pago a la compañía de autobuses y lo que debe pagar cada alumno por el viaje 
 
+Inicio 
 
+ //Declaración de variables
+
+   X(i(0-n))
+ 
+ //Inicialización de variables
+   
+   X<-0 
+
+ //Entrada de datos 
+  
+   <<“Escribir la cantidad de estudiantes que realizarán el viaje”
+
+   >>X
+
+ //Proceso 
+
+   Si(x>=100) entonces
+
+     <<“Cada estudiante deberá pagar $65
+
+   Sino
+
+     Si(x>=50 && x<100) entonces
+
+     <<“Cada estudiante deberá pagar $70
+
+     Sino 
+
+       Si(x>=30 && x<50) entonces
+     <<“Cada estudiante deberá pagar $95
+
+       Sino 
+
+          Si(x<30 ) entonces
+
+     <<“El costó de la renta del autobús es de $4000 sin importar el número de alumnos 
+          FinSi
+
+       FinSi
+
+     FinSi
+
+   Fin Si 
+ 
+Fin 
 # 25.Analice,desarrolle la miniespecificación y realice una prueba de escritorio para el siguiente ejercicio 
 
 Dado un número que se ingresa por teclado se debe verificar si el número es: (a) par o impar, (b) positivo o negativo 
