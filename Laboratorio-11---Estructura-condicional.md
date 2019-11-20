@@ -80,43 +80,46 @@ INICIO
      opc<-0, x<-0
 
     // Entrada de datos
-     << "Ingrese                       
-                    
-     <<”Ingrese el número de día”
-     << “1. Lunes”
-     << “2. Martes”
-     << “3. Miércoles”
-     << “4. Jueves”
-     << “5. Viernes”
-     << “6. Sábado”
-     << “7. Domingo”
-     << “Escribe el número del día de la semana”
-     >>dia
+     <<"Ingrese el paquete que recibirá"
+     <<1. Paquete A: se comprará una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones.
+     <<2. Paquete B: se comprará una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones.
+     <<3. Paquete C: se comprará dos pares de zapatos, tres camisas y tres pantalones.
+     <<4. Paquete D: se tendrá que conformar con un par de zapatos, dos camisas y dos pantalones.
+
+     << "Ingrese el monto que recibirá en el mes de diciembre"
+     >>x      
+
 
     //Proceso
-      Dependiendo de (dia) haga
+      Dependiendo de (opc) haga
+
        Opción 1:
-       << “Lunes”
+
+         Si( x>= 50 000) entonces
+          << "Paquete A: se comprará una televisión, un modular, tres pares de zapatos, cinco camisas y cinco pantalones."
+         FinSi
+                                
        Opción 2:
-       << “Martes”
+
+         Si( x<50 000 && x>= 20 000) entonces
+          << "Paquete B: se comprará una grabadora, tres pares de zapatos, cinco camisas y cinco pantalones."
+         FinSi   
 
        Opción 3:
-       << “Miércoles”
-
+       
+          Si(x<20 000 && x>= 10000 ) entonces
+           << "Paquete C: se comprará dos pares de zapatos, tres camisas y tres pantalones."
+          FinSi   
+                       
        Opción 4:
-       << “Jueves”
 
-       Opción 5:
-       << “Viernes”
-
-       Opción 6:
-       << “Sábado”
-
-       Opción 7:
-       << “Domingo”
-                     
+          Si(  x < 10 000 ) entonces
+           << "Paquete D: se tendrá que conformar con un par de zapatos, dos camisas y dos pantalones."       
+          FinSi   
+                    
+ 
       Fin_Dependiendo_De
 
-      <<"El día es", +dia
+      <<"El paquete a recibir es: ", +opc
 
 FIN
