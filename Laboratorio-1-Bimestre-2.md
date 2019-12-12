@@ -12,6 +12,8 @@
     Fin Para
    Fin proc
 
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/prueba%20de%20escrit%201.PNG)
+
 ## 23. Escriba instrucciones Para individuales para los siguientes casos:
 
 ### a) Al usar un contador _i_ que tiene valor inicial de 1, un valor final de 20 y un incremento de 1.
@@ -53,6 +55,8 @@ a) Proc
         Fin Para
    Fin proc
 
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/variable%20tot%20a.PNG)
+
 b) Proc 
 
     Entero: total, cuenta
@@ -62,6 +66,8 @@ b) Proc
       Fin Para
    Fin proc
 
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/variable%20tot%20b.PNG)
+
 c) Proc 
 
       Entero: total, i
@@ -70,6 +76,9 @@ c) Proc
           total ← total + i
         Fin Para
      Fin proc
+
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/variable%20tot%20c.PNG)
+
 d) Proc 
 
       Entero: total, i
@@ -78,6 +87,8 @@ d) Proc
            total ← total − 1
         Fin Para
     Fin proc
+
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/variable%20tot%20d.PNG)
 
 e) Proc 
 
@@ -88,6 +99,8 @@ e) Proc
         Fin Para
      Fin proc
 
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/variable%20tot%20e.PNG)
+
 f ) Proc 
 
        Entero: total, j
@@ -96,6 +109,8 @@ f ) Proc
           total ← total/2.0
          Fin Para
      Fin proc
+
+![](https://github.com/sofi-jo/FundComputaciones-OF20/blob/master/lab%201%20bm%202/variable%20tot%20f.PNG)
 
 ## 27. Escriba un algoritmo que calcule y visualice el más grande, el más pequeño y la media de N números. El valor de N se solicitaría al principio del algoritmo y los números serán introducidos por el usuario.
 
