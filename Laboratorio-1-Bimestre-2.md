@@ -118,11 +118,105 @@ Entrada: 1 2 3 2 3 5
 
 Salida: Media: 2.66, Mayor: 5, Menor: 1
 
+Entrada: 1 2 3 2 3 5
+
+Salida: Media: 2.66, Mayor: 5, Menor: 1
+
+INICIO
+
+//Declaración de Variables//
+
+lim,num,m,me ,i(0-n)
+
+suma,prom,d(0-n)
+
+ //Inicialización de Variables
+
+   lim<-0;num<-0;m<-999999999;me<-(-999999999);suma<-0;prom<-0
+
+ //Entrada de datos
+
+   <<"Ingrese la cantidad de numeros:"
+
+   <<lim
+
+ //Proceso de datos
+
+    Para(int i=0;i<lim;i++)Haga
+
+      <<"Ingrese el numero " + (i+1) + ":"
+
+     >>num
+
+     suma=suma+num
+
+ Si(num<ma)entonces
+
+
+     ma=num
+
+
+ Fin_Si
+
+
+     Si(num>me)entonces
+
+
+     me=num
+
+
+     Fin_si
+   Fin_Para
+
+   prom= suma
+
+ //Salida
+
+    <<"Media = " + pro
+
+   <<"Numero mayor =" + m
+
+   <<"Numero menor =" + me
+
+FIN
+
 ## 29. Calcule el factorial de un número leído utilizando las sentencias Mientras que y Para.
 
 Entrada: 5
 
 Salida: 120
+
+INICIO
+
+ //Declaración de Variables
+
+   n,fac,c,d(0-n)
+
+ //Inicializacion de Variables//
+
+   n<- 0;fact<-1,cont<-1
+
+ //Entrada de datos//
+
+  <<"Ingrese el numero: "
+
+    n
+
+ //Proceso de datos//
+
+   Mientras (cont<=n) Hacer
+
+    fac<-fac*cont
+
+    cont<-cont+1
+
+   Fin_Mientras
+
+ //Salida de Datos//
+
+   <<"EL factorial es : " + fac
+
+FIN
 
 ## 36. Construya un algoritmo que reciba como datos de entrada n números enteros y regrese como dato de salida el mayor de estos números.
 
@@ -130,3 +224,41 @@ Entrada: 4 6 2 7 3
 
 Salida: El número mayor es: 7
 
+INICIO
+
+ //Declaración de Variables//
+
+   cant,num,mayor, i(0-n)
+
+ //Inicializacion de Variables//
+
+   cant<-0;num<-0;mayor<-(-99999999)
+
+ //Entrada de Datos//
+
+   <<"Ingrese la cantidad de numeros:"
+
+   <<cant
+
+ //Proceso de Datos//
+
+   Para(i=0;i<cant;i++)Haga
+
+     <<"Ingrese el numero + (i+1) + ":"
+
+     >>num
+
+       si(num>ma)entonces
+
+
+         ma=num
+
+
+       Fin_si
+   Fin_Para
+
+ //Salida de Datos//
+
+   <<"El numero mayor es : " + ma
+
+FIN
